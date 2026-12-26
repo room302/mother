@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "엄마는 그 집에 온 적이 없다",
+  "short_name": "엄마는 그 집에 온 적이 없다",
+  "description": "하루에 한 편씩 열리는 7일짜리 공포 미스터리 퍼즐 게임",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d0d",
+  "theme_color": "#0b0d0d",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
